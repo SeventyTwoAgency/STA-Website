@@ -29,7 +29,7 @@
   <div class="container narrow page-hero">
     <p class="eyebrow">Privacy</p>
     <h1>Privacy Policy</h1>
-    <p>Last updated 21 November 2026</p>
+    <p>Last updated 30 November 2026</p>
   </div>
 
   <div class="container narrow prose">
@@ -39,9 +39,9 @@
 
     <h2>What the app does with data</h2>
     <ul>
-      <li><strong>Battery readings</strong> from your monitors (voltage and the time of each reading) and from lithium batteries with Bluetooth (also current, charge and temperature) are stored only on your device. They never leave it unless you export them or send a battery report yourself (below).</li>
+      <li><strong>Battery readings</strong> from your monitors (voltage and the time of each reading) and from lithium batteries with Bluetooth (also current, charge and temperature) are stored only on your device. They never leave it unless you export them, send them to your own Home Assistant, or send a report yourself (below).</li>
       <li><strong>Names and settings</strong> you give your batteries and vehicles are stored only on your device.</li>
-      <li><strong>Voltsure works fully offline and has no servers.</strong> Your readings, names and settings are never uploaded anywhere.</li>
+      <li><strong>Voltsure works fully offline and has no servers.</strong> Your readings, names and settings are never sent to us or uploaded to any service.</li>
       <li><strong>The app never asks for your location.</strong></li>
     </ul>
 
@@ -50,6 +50,10 @@
 
     <h2>Bluetooth</h2>
     <p>Voltsure uses Bluetooth only to read your battery monitors, lithium batteries and the Victron devices you add. Bluetooth is used directly between your device and the monitor, battery or Victron device; nothing passes through any other service. A lithium battery’s Bluetooth PIN, if it needs one, is kept in your device’s Keychain, on that device only, and is sent only to that battery, never anywhere else. A Victron device’s encryption key, if you paste one in from VictronConnect, is kept in your device’s Keychain, on that device only, and is never sent anywhere.</p>
+
+    <h2>Home Assistant</h2>
+    <p>If you connect your own Home Assistant (Settings → Data &amp; Storage → Home Assistant), Voltsure sends it your batteries’ names and readings (voltage, charge, status and when each was last seen; a lithium battery’s current, cells and temperature) and your linked Victron devices’ readings, and fills in hours it missed from the readings on your device. To register, it also sends your iPhone’s name and model, iOS version and Voltsure’s version. Everything goes straight from your device to the Home Assistant address you chose; nothing passes through us. You choose which batteries and devices are sent and how often, and can disconnect at any time.</p>
+    <p>To find your Home Assistant, Voltsure looks on your local network only when you open that screen. Signing in happens on your Home Assistant’s own page; Home Assistant reads a page on this website to check the sign-in is from Voltsure, then hands the sign-in straight back to the app; nothing about you or your batteries reaches this website. Your sign-in or access token is kept in your device’s Keychain, on that device only, and isn’t included in backups.</p>
 
     <h2>Notifications</h2>
     <p>Low-voltage alerts are created on your device. They are not sent from a server.</p>
@@ -61,8 +65,11 @@
     <p>While support for lithium batteries is new, Voltsure may ask whether a battery’s readings look right, and Battery Settings offers <strong>Send Battery Report</strong>. Either way, Voltsure writes an email in your Mail app (or text you can share another way) with the battery type, its Bluetooth name, what Voltsure read, the battery’s last replies, how the connection went, and the app and iOS versions. It never includes your Bluetooth PIN or your location. You see all of it and can change it before you send it; nothing is sent unless you send it, and it goes only to us, to help make your battery work.</p>
     <p>A Victron Smart Lithium battery or Lynx Smart BMS page asks the same. Its report holds the device type, what Voltsure read and the decoded broadcast it came from, and the app and iOS versions; never the device’s encryption key or your location.</p>
 
+    <h2>Nearby device reports</h2>
+    <p>If Voltsure doesn’t find your battery, Add Battery → Can’t see your monitor? → <strong>Still Not Listed?</strong> lists the Bluetooth devices your iPhone can hear. Only the devices you tick go into an email to us (or a text file you can share another way): their names, what they advertise, signal strength, and the app and iOS versions. Never your location. You see it all and can change it first; nothing is sent unless you send it.</p>
+
     <h2>Deleting your data</h2>
-    <p>Delete all readings from Settings → Data &amp; Storage, or delete the app to remove everything it stored.</p>
+    <p>Delete all readings from Settings → Data &amp; Storage, or delete the app to remove everything it stored. Readings already sent to your Home Assistant stay there until you delete the Voltsure device in Home Assistant (Settings → Devices &amp; services → Mobile App).</p>
 
     <h2>Children</h2>
     <p>Voltsure collects no data from anyone, including children.</p>

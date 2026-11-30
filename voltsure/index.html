@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voltsure – Private Battery Monitor for Campervans &amp; Motorhomes</title>
-<meta name="description" content="Voltsure brings any number of BM2, BM6 and BM7 Bluetooth battery monitors, including the BM200 and BM300 Pro, and lithium batteries with Bluetooth (Fogstar, Renogy and other JBD-based batteries) into one clear, private view of the batteries in your van, motorhome, caravan, car or boat, with Victron Smart devices beside them. No account, no tracking, works offline. iPhone, iPad, Mac and CarPlay.">
+<meta name="description" content="Voltsure brings any number of BM2, BM6 and BM7 Bluetooth battery monitors, including the BM200 and BM300 Pro, and lithium batteries with Bluetooth (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries) into one clear, private view of the batteries in your van, motorhome, caravan, car or boat, with Victron Smart devices beside them, and sends them to your own Home Assistant if you like. No account, no tracking, works offline. iPhone, iPad, Mac and CarPlay.">
 <link rel="canonical" href="https://www.seventytwoagency.co.uk/voltsure/">
 <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Voltsure">
 <meta property="og:title" content="Voltsure – Private Battery Monitor">
-<meta property="og:description" content="Know your leisure and starter batteries at a glance. No account, no tracking, no location. Your readings never leave your device.">
+<meta property="og:description" content="Know your leisure and starter batteries at a glance. No account, no tracking, no location. Your readings stay on your device, unless you send them to your own Home Assistant.">
 <meta property="og:url" content="https://www.seventytwoagency.co.uk/voltsure/">
 <meta property="og:image" content="https://www.seventytwoagency.co.uk/voltsure/assets/icon-1024.png">
 <meta name="twitter:card" content="summary">
@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Voltsure",
-  "description": "Private battery monitor app for campervans, motorhomes and caravans. Reads any number of BM2, BM6, BM7, BM200 and BM300 Pro Bluetooth battery monitors, in any mix, lithium batteries with a Bluetooth BMS (Fogstar, Renogy and other JBD-based batteries), and Victron Smart devices.",
+  "description": "Private battery monitor app for campervans, motorhomes and caravans. Reads any number of BM2, BM6, BM7, BM200 and BM300 Pro Bluetooth battery monitors, in any mix, lithium batteries with a Bluetooth BMS (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries), and Victron Smart devices, and sends readings to Home Assistant.",
   "url": "https://www.seventytwoagency.co.uk/voltsure/",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "iOS, iPadOS, macOS",
@@ -55,7 +55,7 @@
         <img class="hero-icon" src="assets/icon.svg" alt="Voltsure app icon" width="76" height="76">
         <p class="eyebrow">Battery monitor for life on the road</p>
         <h1>Know your batteries. <span class="grad-text">Keep your privacy.</span></h1>
-        <p class="lede">Voltsure brings all your Bluetooth battery monitors, BM2, BM6 or BM7, as many as you have, your lithium batteries with Bluetooth, and your Victron Smart devices into one clear, private view of the batteries in your van, motorhome, caravan, car or boat. No account, no tracking, and your readings never leave your device.</p>
+        <p class="lede">Voltsure brings all your Bluetooth battery monitors, BM2, BM6 or BM7, as many as you have, your lithium batteries with Bluetooth, and your Victron Smart devices into one clear, private view of the batteries in your van, motorhome, caravan, car or boat. No account, no tracking, and your readings stay on your device, unless you send them to your own Home Assistant.</p>
         <div class="actions">
           <a class="store-badge" href="https://apps.apple.com/app/id6823759055"><img src="../assets/img/apps/app-store-badge.svg" alt="Download Voltsure on the App Store" height="54"></a>
           <a class="btn btn-secondary" href="devices.html">Check your monitor</a>
@@ -88,7 +88,7 @@
         <p class="eyebrow">Every monitor, every battery</p>
         <h2>Mix your monitors. Add as many as you like.</h2>
         <p>Voltsure reads BM2, BM6 and BM7 Bluetooth battery monitors, including the BM200 and BM300 Pro, side by side in one app. Most monitor apps work with only their own brand. The BM2, BM6 and BM200 are tested; the BM7 / BM300 Pro works on a real monitor and is still marked experimental. <a href="devices.html">See every monitor and Victron device, and how each is tested</a>.</p>
-        <p>Lithium batteries with Bluetooth built in need no monitor at all: Voltsure reads Fogstar and other batteries with a JBD BMS (the ones the Xiaoxiang app reads) and Renogy batteries, showing the battery’s own charge, the current in or out, and every cell. Experimental, and read-only: Voltsure never changes the battery’s settings.</p>
+        <p>Lithium batteries with Bluetooth built in need no monitor at all: Voltsure reads Fogstar and other batteries with a JBD BMS (the ones the Xiaoxiang app reads), Renogy, LiTime (also sold as Redodo and Power Queen) and ECO-WORTHY batteries, showing the battery’s own charge, the current in or out, and every cell. Experimental, and read-only: Voltsure never changes the battery’s settings.</p>
         <p>With Pro, Voltsure also reads Victron Smart solar chargers, shunts, Orion DC-DC and mains chargers, live, and Victron’s own lithium batteries (experimental), with no extra hardware: Voltsure stays connected to them over Bluetooth, so readings keep coming with your iPhone locked.</p>
         <p>Put one on the leisure battery and another on the starter, then add a second van, a caravan or a boat. There’s no limit on how many batteries you add, in Free or Pro. Each one keeps its own name, battery type and alert level, and every connected monitor reads at the same time.</p>
       </div>
@@ -96,7 +96,7 @@
         <li><span class="pill model">BM2</span><span>Battery Monitor and Li Battery Monitor: voltage and history.</span></li>
         <li><span class="pill model">BM6</span><span>Also sold as the BM200. Adds temperature and the monitor’s own status.</span></li>
         <li><span class="pill model">BM7</span><span>Also sold as the BM300 Pro. Temperature and status, like the BM6, and 6, 12 or 24 V batteries. Experimental.</span></li>
-        <li><span class="pill model">Lithium</span><span>Fogstar, Liontron, Supervolt and other JBD-based batteries, and Renogy batteries: charge, current and cells from the battery’s own BMS. Experimental.</span></li>
+        <li><span class="pill model">Lithium</span><span>Fogstar, Liontron, Supervolt and other JBD-based batteries, Renogy, LiTime, Redodo, Power Queen and ECO-WORTHY batteries: charge, current and cells from the battery’s own BMS. Experimental.</span></li>
         <li><span class="pill model">Rebadges</span><span>intAct Battery Guard (experimental), and monitors sold under other brands and names.</span></li>
         <li><span class="pill model">Victron</span><span>Smart solar chargers, shunts, Orion DC-DC and mains chargers: live readings beside your batteries, and a SmartSolar’s last 30 days. Pro.</span></li>
         <li><span class="pill charging">No limit</span><span>As many monitors as you like, in any mix.</span></li>
@@ -142,6 +142,11 @@
           <h3>Vehicles &amp; export <span class="tag-pro">PRO</span></h3>
           <p>Group batteries by vehicle, with number plates, and export your readings as CSV whenever you like.</p>
         </div>
+        <div class="card">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 9.5V21h14V9.5"/><path d="m12.5 11-2 3.5h3l-2 3.5"/></svg></div>
+          <h3>Home Assistant <span class="tag-pro">PRO</span></h3>
+          <p>Send your readings to your own Home Assistant, at home or away, for its dashboards and automations. Straight from your iPhone to it, never through us.</p>
+        </div>
       </div>
       <div class="shots">
         <figure>
@@ -164,25 +169,25 @@
   <section class="alt" id="new">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">New in Voltsure 3.9.5</p>
-        <h2>Lithium batteries, no monitor needed</h2>
-        <p>Voltsure 3.9.5 reads lithium batteries with Bluetooth straight from their own BMS, so you see the battery&rsquo;s own charge, the current in or out, and every cell.</p>
+        <p class="eyebrow">New in Voltsure 3.10</p>
+        <h2>Your batteries in Home Assistant</h2>
+        <p>Voltsure 3.10 sends your readings to your own Home Assistant, reads more lithium batteries, and finds a battery even while its own app holds on to it.</p>
       </div>
       <div class="grid">
         <div class="card">
           <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 10v4M10 10v4M14 10v4"/></svg></div>
-          <h3>Fogstar and other JBD batteries</h3>
-          <p>Fogstar, Liontron, Supervolt, Chins and other batteries with a JBD BMS (the ones the Xiaoxiang app reads). Newer Fogstars ask for their Bluetooth PIN, kept in your iPhone&rsquo;s Keychain.</p>
+          <h3>Home Assistant <span class="tag-pro">PRO</span></h3>
+          <p>Sign in on Home Assistant&rsquo;s own page and your batteries and Victron devices appear as sensors. When your iPhone reaches it again, Voltsure fills in the hours it missed, up to 30 days back. Copy the starter dashboard to begin.</p>
         </div>
         <div class="card">
           <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8.5 12a3.5 3.5 0 0 1 7 0"/><circle cx="12" cy="16" r="1.5"/></svg></div>
-          <h3>Renogy batteries</h3>
-          <p>Renogy lithium batteries with a BT-2 module or Bluetooth built in. A BT-2 on a Renogy charger or solar controller isn&rsquo;t read yet.</p>
+          <h3>LiTime and ECO-WORTHY</h3>
+          <p>LiTime batteries, also sold as Redodo, Power Queen and Starry Sea, and ECO-WORTHY batteries, beside Fogstar, Renogy and the other JBD-based batteries. Read-only and experimental, like the rest.</p>
         </div>
         <div class="card">
           <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h3>Read-only, and new</h3>
-          <p>Voltsure never changes the battery&rsquo;s settings. Support is experimental: after a few readings the battery&rsquo;s page asks whether it looks right, and Add Battery lists every supported monitor and battery.</p>
+          <h3>Found, even when it&rsquo;s busy</h3>
+          <p>A battery its own app is connected to is listed in Add Battery, and Voltsure starts reading once you close that app. Still not there? <strong>Still Not Listed?</strong> sends us what your iPhone can hear, and we&rsquo;ll tell you whether Voltsure can read it.</p>
         </div>
       </div>
 
@@ -291,6 +296,7 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>7 and 30 day history</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Vehicles with number plates</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Power System and Victron devices</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Home Assistant</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>CSV export and themes</li>
           </ul>
         </div>
@@ -329,7 +335,7 @@
     <div class="container narrow">
       <img class="hero-icon" src="assets/icon.svg" alt="" width="76" height="76">
       <h2>Set off knowing your batteries are fine</h2>
-      <p>Voltsure works with BM2, BM6, BM7, BM200 and BM300 Pro Bluetooth battery monitors, as many as you have, lithium batteries with a Bluetooth BMS (Fogstar, Renogy and other JBD-based batteries), and Victron Smart devices. iPhone or iPad with iOS 18.5 or later, or a Mac with Apple silicon.</p>
+      <p>Voltsure works with BM2, BM6, BM7, BM200 and BM300 Pro Bluetooth battery monitors, as many as you have, lithium batteries with a Bluetooth BMS (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries), and Victron Smart devices. iPhone or iPad with iOS 18.5 or later, or a Mac with Apple silicon.</p>
       <div class="actions">
         <a class="store-badge" href="https://apps.apple.com/app/id6823759055"><img src="../assets/img/apps/app-store-badge.svg" alt="Download Voltsure on the App Store" height="54"></a>
         <a class="btn btn-secondary" href="devices.html">Check your monitor</a>

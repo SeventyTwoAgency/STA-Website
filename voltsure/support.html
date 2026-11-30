@@ -62,12 +62,12 @@
 
     <details>
       <summary>Which lithium batteries work, and what do they show?</summary>
-      <div><p>Lithium batteries with Bluetooth built in can be added without a monitor: Fogstar and other batteries with a JBD BMS (the ones the Xiaoxiang app reads: Liontron, Supervolt, Chins, Titan, SBL, Lossigy and more), and Renogy batteries with a BT-2 module (it shows as BT-TH-…) or Bluetooth built in. Tap + on the Batteries screen; close the battery’s own app first.</p><p>Voltsure shows the battery’s own charge, which its BMS works out by counting what goes in and out, the current (above zero is charging) and power, each cell’s voltage with the spread between them, its temperatures, cycles and capacity, and any alarm the BMS reports. The BMS keeps no history, so readings are saved, one a minute, while it’s connected.</p><p>Support is <strong>experimental</strong>: it’s built from the published protocols in the open-source aiobmsble project and hasn’t yet been tested on every battery. Voltsure only reads the battery: it never changes its settings or switches charging or discharging on or off. If yours doesn’t read right, please <a href="mailto:info@seventytwoagency.co.uk?subject=Voltsure%20lithium%20battery">tell us</a> which battery it is and what you see.</p></div>
+      <div><p>Lithium batteries with Bluetooth built in can be added without a monitor: Fogstar and other batteries with a JBD BMS (the ones the Xiaoxiang app reads: Liontron, Supervolt, Chins, Titan, SBL, Lossigy and more), Renogy batteries with a BT-2 module (it shows as BT-TH-…) or Bluetooth built in, LiTime batteries (also sold as Redodo, Power Queen and Starry Sea), and ECO-WORTHY batteries. Tap + on the Batteries screen; close the battery’s own app first.</p><p>Voltsure shows the battery’s own charge, which its BMS works out by counting what goes in and out, the current (above zero is charging) and power, each cell’s voltage with the spread between them, its temperatures, cycles and capacity, and any alarm the BMS reports. The BMS keeps no history, so readings are saved, one a minute, while it’s connected.</p><p>Support is <strong>experimental</strong>: it’s built from the published protocols in the open-source aiobmsble project and hasn’t yet been tested on every battery. Voltsure only reads the battery: it never changes its settings or switches charging or discharging on or off. If yours doesn’t read right, please <a href="mailto:info@seventytwoagency.co.uk?subject=Voltsure%20lithium%20battery">tell us</a> which battery it is and what you see.</p></div>
     </details>
 
     <details>
       <summary>Voltsure doesn’t find my lithium battery</summary>
-      <div><p>First close the battery’s own app (Fogstar, Xiaoxiang or Renogy’s), as most batteries talk to one phone at a time, and stay within about 10&nbsp;m.</p><p>If you renamed the battery in its own app, it won’t show in the main list, because Voltsure recognises batteries by their usual names. In Add Battery, tap <strong>Can’t see your monitor?</strong>: a Fogstar or other JBD battery shows there under its new name, marked <strong>Same Bluetooth as Fogstar and JBD batteries</strong>. Pick it to add it. Lights and other gadgets can use the same Bluetooth, so if what you picked isn’t a battery, it won’t give readings: tap Cancel and pick another.</p><p>If it doesn’t answer after a few seconds, it may have a PIN set in its app: see below. (Finding renamed batteries is new in Voltsure 3.9.6.)</p></div>
+      <div><p>First close the battery’s own app (Fogstar, Xiaoxiang, Renogy DC Home, LiTime or ECO-WORTHY), as most batteries talk to one phone at a time, and stay within about 10&nbsp;m.</p><p>A battery that app is connected to on this iPhone doesn’t show up to other apps. Add Battery lists it under <strong>Connected to another app</strong>: pick it to add it now, and Voltsure starts reading once you close the other app.</p><p>If you renamed the battery in its own app, it won’t show in the main list, because Voltsure recognises batteries by their usual names. In Add Battery, tap <strong>Can’t see your monitor?</strong>: a Fogstar or other JBD battery shows there under its new name, marked <strong>Same Bluetooth as Fogstar and JBD batteries</strong>. Pick it to add it. Lights and other gadgets can use the same Bluetooth, so if what you picked isn’t a battery, it won’t give readings: tap Cancel and pick another.</p><p>If it doesn’t answer after a few seconds, it may have a PIN set in its app: see below.</p><p>Still not there? Under Can’t see your monitor?, tap <strong>Still Not Listed?</strong>, tick your battery and tap Send. Voltsure writes an email with what those devices send out, which you see before you send it, and we’ll tell you whether Voltsure can read your battery.</p></div>
     </details>
 
     <details>
@@ -86,8 +86,23 @@
     </details>
 
     <details>
+      <summary>It says another app may be using my battery</summary>
+      <div><p>The battery connected but didn’t send anything back. Usually its own app still holds it on your iPhone: the Fogstar app keeps hold for about 5 minutes after you close it. Close the battery’s app (Fogstar, Renogy DC Home, LiTime or ECO-WORTHY), then turn Bluetooth off and on in Control Centre. Voltsure keeps trying and reads as soon as the battery answers.</p></div>
+    </details>
+
+    <details>
       <summary>The battery’s own app can’t connect</summary>
       <div><p>Most lithium batteries talk to one phone at a time. In Voltsure, open the battery’s Battery Settings and tap <strong>Let the Battery’s App Connect</strong>: Voltsure steps aside so Xiaoxiang or Renogy’s app can connect, and connects again once that app lets go of the battery (or after 10 minutes if you stay in Voltsure).</p></div>
+    </details>
+
+    <details>
+      <summary>How do I send readings to Home Assistant?</summary>
+      <div><p>With Voltsure Pro, go to Settings → Data &amp; Storage → Home Assistant. Voltsure looks for your Home Assistant on your Wi-Fi, or you can type its address (an IP address also works over a VPN like Tailscale). Tap Connect and sign in on Home Assistant’s own page; your batteries appear as the Voltsure device, with each battery’s voltage, charge, status and when it was last seen, a lithium battery’s current, cells and temperature, and each linked Victron device’s readings.</p><p>Home Assistant updates while your iPhone can hear the batteries, so mostly while you’re near the van. When your iPhone reaches Home Assistant again, Voltsure fills in each hour it missed from its own readings, up to 30 days back (an average, low and high per hour, shown in Statistics graph cards). <strong>Copy Dashboard</strong> gives you a starter dashboard to paste into Home Assistant’s raw configuration editor.</p><p>Away from home, Voltsure uses Nabu Casa or the internet address set in Home Assistant, or an Away Address you enter. Readings go straight from your iPhone to your Home Assistant, never to us.</p></div>
+    </details>
+
+    <details>
+      <summary>Home Assistant warns I’m giving seventytwoagency.co.uk access</summary>
+      <div><p>Home Assistant shows that for any app but its own: it names the app by its web address, and seventytwoagency.co.uk/voltsure/ha is Voltsure’s. The access goes to Voltsure on your iPhone, and readings go only to your Home Assistant, never to us. If signing in doesn’t work, for example on a Home Assistant without internet access, use a long-lived access token instead (your profile → Security in Home Assistant).</p></div>
     </details>
 
     <details>
@@ -156,7 +171,7 @@
 
     <details>
       <summary>Does Voltsure collect my data?</summary>
-      <div><p>No. No account, no servers, no location, no analytics. It works fully offline. See the <a href="privacy.html">privacy policy</a>.</p></div>
+      <div><p>No. No account, no servers, no location, no analytics. It works fully offline. If you connect your own Home Assistant, readings go there and nowhere else. See the <a href="privacy.html">privacy policy</a>.</p></div>
     </details>
   </div>
 </main>
