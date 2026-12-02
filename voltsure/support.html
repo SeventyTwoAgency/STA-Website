@@ -96,6 +96,11 @@
     </details>
 
     <details>
+      <summary>Who do I ask for help?</summary>
+      <div><p>Voltsure is made independently. It isn’t made by or connected to Fogstar, Renogy, LiTime, ECO-WORTHY, Victron or the makers of the BM2, BM6 and BM7, so please ask us, not them, about anything in Voltsure: <a href="mailto:info@seventytwoagency.co.uk?subject=Voltsure%20support">email us</a>, or tap Contact Support in the app’s Help. For the battery itself, its own app, settings and warranty, ask whoever sold it.</p></div>
+    </details>
+
+    <details>
       <summary>How do I send readings to Home Assistant?</summary>
       <div><p>With Voltsure Pro, go to Settings → Data &amp; Storage → Home Assistant. Voltsure looks for your Home Assistant on your Wi-Fi, or you can type its address (an IP address also works over a VPN like Tailscale). Tap Connect and sign in on Home Assistant’s own page; your batteries appear as the Voltsure device, with each battery’s voltage, charge, status and when it was last seen, a lithium battery’s current, cells and temperature, and each linked Victron device’s readings.</p><p>Home Assistant shows current values while your iPhone can hear the batteries, so mostly while you’re near the van. While a battery is out of range, or a Victron device isn’t heard, its readings show as unavailable rather than the last value, so graphs don’t draw a flat line through time away; Last Seen still says when the last reading was, and what it was.</p><p>When your iPhone reaches Home Assistant again, Voltsure fills in each hour it missed, up to 30 days back (an average, low and high per hour, shown in Statistics graph cards). That includes time you were away from the van: a BM2, BM6 or BM7 keeps its own log of the last few days, which Voltsure downloads when you’re back in range and then sends on. Lithium batteries and Victron devices keep no log Voltsure can send, so their time out of range stays a gap. <strong>Copy Dashboard</strong> gives you a starter dashboard to paste into Home Assistant’s raw configuration editor.</p><p>Away from home, Voltsure uses Nabu Casa or the internet address set in Home Assistant, or an Away Address you enter. Readings go straight from your iPhone to your Home Assistant, never to us.</p></div>
     </details>
