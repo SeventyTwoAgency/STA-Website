@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Works with Voltsure – BM2, BM6, BM7, BM200, BM300 Pro and Victron</title>
-<meta name="description" content="Every battery monitor and Victron device Voltsure reads, and which ones are tested on real hardware: BM2, BM6, BM200, BM7, BM300 Pro, intAct Battery Guard, SmartSolar, SmartShunt, Orion Smart, Blue Smart chargers, Smart Lithium batteries and the Lynx Smart BMS, and lithium batteries with Bluetooth from Fogstar, Renogy, LiTime and ECO-WORTHY.">
+<meta name="description" content="Every battery monitor, Victron device and Renogy solar controller Voltsure reads, and which ones are tested on real hardware: BM2, BM6, BM200, BM7, BM300 Pro, intAct Battery Guard, SmartSolar, SmartShunt, Orion Smart, Blue Smart chargers, Smart Lithium batteries and the Lynx Smart BMS, Renogy Rover, Wanderer and Adventurer solar controllers, and lithium batteries with Bluetooth from Fogstar, Renogy, LiTime and ECO-WORTHY.">
 <link rel="canonical" href="https://www.seventytwoagency.co.uk/voltsure/devices.html">
 <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -31,7 +31,7 @@
   <div class="container page-hero">
     <p class="eyebrow">Works with</p>
     <h1>Check your monitor before you buy</h1>
-    <p>Every battery monitor and Victron device Voltsure reads, and how far each has been tested. Mix them freely, as many as you like.</p>
+    <p>Every battery monitor, Victron device and Renogy solar controller Voltsure reads, and how far each has been tested. Mix them freely, as many as you like.</p>
   </div>
 
   <div class="container compat">
@@ -85,6 +85,15 @@
     </table>
     <p class="note">The encryption key from VictronConnect is optional. With it, Voltsure also reads the device’s Instant Readout broadcasts, so it keeps updating while another phone is connected. See <a href="support.html">Support</a> for where to find it.</p>
 
+    <h2 id="renogy">Renogy solar charge controllers <span class="tag-pro">PRO</span></h2>
+    <p class="muted">Added in the Power System as a solar charger, beside your batteries and Victron devices, on CarPlay and in Home Assistant. No key needed. Read-only: Voltsure never switches the load or changes a setting.</p>
+    <table class="compat-table">
+      <thead><tr><th scope="col">Controller</th><th scope="col">Reads</th><th scope="col">Status</th><th scope="col">Notes</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Rover, Wanderer and Adventurer with a BT-1 or BT-2 module</th><td data-label="Reads">Solar power, battery voltage, charging current and state, load, today’s yield</td><td><span class="pill stable">Built from protocol</span></td><td>New in 3.10.3. Shows as BT-TH-…; reads every 10 seconds while Voltsure is open. Close Renogy’s app first, as the module takes one phone at a time.</td></tr>
+      </tbody>
+    </table>
+
     <h2 id="phones">Your iPhone, iPad and Mac</h2>
     <ul class="prose-list">
       <li>iPhone or iPad with iOS 18.5 or later, and Bluetooth.</li>
@@ -93,7 +102,7 @@
     </ul>
 
     <h2 id="not-yet">Not yet</h2>
-    <p>Voltsure doesn’t yet read lithium batteries with other BMS boards (JK, Daly, Seplos and others), Renogy DC-DC chargers, solar controllers and shunts (a charger’s BT-2 shows as BT-TH-… too; Voltsure says it isn’t a battery), temperature sensors, gas level sensors, heaters or fridges yet. If there’s a device you’d like to see, <a href="mailto:info@seventytwoagency.co.uk?subject=Voltsure%20device%20request">email us</a> its make and model.</p>
+    <p>Voltsure doesn’t yet read lithium batteries with other BMS boards (JK, Daly, Seplos and others), Renogy DC-DC chargers and shunts (a DC-DC charger’s BT-2 shows as BT-TH-… too; Voltsure says it isn’t a battery), temperature sensors, gas level sensors, heaters or fridges yet. If there’s a device you’d like to see, <a href="mailto:info@seventytwoagency.co.uk?subject=Voltsure%20device%20request">email us</a> its make and model.</p>
 
     <div class="callout">
       <p><strong>Got a monitor that isn’t listed, or one that doesn’t work as it should?</strong></p>

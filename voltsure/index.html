@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voltsure – Private Battery Monitor for Campervans &amp; Motorhomes</title>
-<meta name="description" content="Voltsure brings any number of BM2, BM6 and BM7 Bluetooth battery monitors, including the BM200 and BM300 Pro, and lithium batteries with Bluetooth (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries) into one clear, private view of the batteries in your van, motorhome, caravan, car or boat, with Victron Smart devices beside them, and sends them to your own Home Assistant if you like. No account, no tracking, works offline. iPhone, iPad, Mac and CarPlay.">
+<meta name="description" content="Voltsure brings any number of BM2, BM6 and BM7 Bluetooth battery monitors, including the BM200 and BM300 Pro, and lithium batteries with Bluetooth (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries) into one clear, private view of the batteries in your van, motorhome, caravan, car or boat, with Victron Smart devices and Renogy solar controllers beside them, and sends them to your own Home Assistant if you like. No account, no tracking, works offline. iPhone, iPad, Mac and CarPlay.">
 <link rel="canonical" href="https://www.seventytwoagency.co.uk/voltsure/">
 <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Voltsure",
-  "description": "Private battery monitor app for campervans, motorhomes and caravans. Reads any number of BM2, BM6, BM7, BM200 and BM300 Pro Bluetooth battery monitors, in any mix, lithium batteries with a Bluetooth BMS (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries), and Victron Smart devices, and sends readings to Home Assistant.",
+  "description": "Private battery monitor app for campervans, motorhomes and caravans. Reads any number of BM2, BM6, BM7, BM200 and BM300 Pro Bluetooth battery monitors, in any mix, lithium batteries with a Bluetooth BMS (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries), Victron Smart devices and Renogy solar controllers, and sends readings to Home Assistant.",
   "url": "https://www.seventytwoagency.co.uk/voltsure/",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "iOS, iPadOS, macOS",
@@ -89,7 +89,7 @@
         <h2>Mix your monitors. Add as many as you like.</h2>
         <p>Voltsure reads BM2, BM6 and BM7 Bluetooth battery monitors, including the BM200 and BM300 Pro, side by side in one app. Most monitor apps work with only their own brand. The BM2, BM6 and BM200 are tested; the BM7 / BM300 Pro works on a real monitor and is still marked experimental. <a href="devices.html">See every monitor and Victron device, and how each is tested</a>.</p>
         <p>Lithium batteries with Bluetooth built in need no monitor at all: Voltsure reads Fogstar and other batteries with a JBD BMS (the ones the Xiaoxiang app reads), Renogy, LiTime (also sold as Redodo and Power Queen) and ECO-WORTHY batteries, showing the battery’s own charge, the current in or out, and every cell. Experimental, and read-only: Voltsure never changes the battery’s settings.</p>
-        <p>With Pro, Voltsure also reads Victron Smart solar chargers, shunts, Orion DC-DC and mains chargers, live, and Victron’s own lithium batteries (experimental), with no extra hardware: Voltsure stays connected to them over Bluetooth, so readings keep coming with your iPhone locked.</p>
+        <p>With Pro, Voltsure also reads Victron Smart solar chargers, shunts, Orion DC-DC and mains chargers, live, and Victron’s own lithium batteries (experimental), with no extra hardware: Voltsure stays connected to them over Bluetooth, so readings keep coming with your iPhone locked. Renogy Rover, Wanderer and Adventurer solar controllers with a BT-1 or BT-2 module show beside them too (new and experimental).</p>
         <p>Put one on the leisure battery and another on the starter, then add a second van, a caravan or a boat. There’s no limit on how many batteries you add, in Free or Pro. Each one keeps its own name, battery type and alert level, and every connected monitor reads at the same time.</p>
       </div>
       <ul class="status-list">
@@ -99,6 +99,7 @@
         <li><span class="pill model">Lithium</span><span>Fogstar, Liontron, Supervolt and other JBD-based batteries, Renogy, LiTime, Redodo, Power Queen and ECO-WORTHY batteries: charge, current and cells from the battery’s own BMS. Experimental.</span></li>
         <li><span class="pill model">Rebadges</span><span>intAct Battery Guard (experimental), and monitors sold under other brands and names.</span></li>
         <li><span class="pill model">Victron</span><span>Smart solar chargers, shunts, Orion DC-DC and mains chargers: live readings beside your batteries, and a SmartSolar’s last 30 days. Pro.</span></li>
+        <li><span class="pill model">Renogy</span><span>Rover, Wanderer and Adventurer solar controllers with a BT-1 or BT-2 module: solar power, charging and today’s yield. Experimental. Pro.</span></li>
         <li><span class="pill charging">No limit</span><span>As many monitors as you like, in any mix.</span></li>
       </ul>
     </div>
@@ -171,7 +172,7 @@
       <div class="section-head">
         <p class="eyebrow">New in Voltsure 3.10</p>
         <h2>Your batteries in Home Assistant</h2>
-        <p>Voltsure 3.10 sends your readings to your own Home Assistant, reads more lithium batteries, and finds a battery even while its own app holds on to it.</p>
+        <p>Voltsure 3.10 sends your readings to your own Home Assistant, reads more lithium batteries and Renogy solar controllers, and finds a battery even while its own app holds on to it.</p>
       </div>
       <div class="grid">
         <div class="card">
@@ -183,6 +184,11 @@
           <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12a7 7 0 0 1 14 0"/><path d="M8.5 12a3.5 3.5 0 0 1 7 0"/><circle cx="12" cy="16" r="1.5"/></svg></div>
           <h3>LiTime and ECO-WORTHY</h3>
           <p>LiTime batteries, also sold as Redodo, Power Queen and Starry Sea, and ECO-WORTHY batteries, beside Fogstar, Renogy and the other JBD-based batteries. Read-only and experimental, like the rest.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+          <h3>Renogy solar controllers <span class="tag-pro">PRO</span></h3>
+          <p>A Rover, Wanderer or Adventurer with a BT-1 or BT-2 module joins your Power System as a solar charger: solar power, charging current and today&rsquo;s yield, on the map, on CarPlay and in Home Assistant. No key needed. New in 3.10.3, experimental.</p>
         </div>
         <div class="card">
           <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
@@ -295,7 +301,7 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Home Screen and Lock Screen widgets</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>7 and 30 day history</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Vehicles with number plates</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Power System and Victron devices</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Power System, Victron devices and Renogy solar controllers</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Home Assistant</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>CSV export and themes</li>
           </ul>
@@ -335,7 +341,7 @@
     <div class="container narrow">
       <img class="hero-icon" src="assets/icon.svg" alt="" width="76" height="76">
       <h2>Set off knowing your batteries are fine</h2>
-      <p>Voltsure works with BM2, BM6, BM7, BM200 and BM300 Pro Bluetooth battery monitors, as many as you have, lithium batteries with a Bluetooth BMS (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries), and Victron Smart devices. iPhone or iPad with iOS 18.5 or later, or a Mac with Apple silicon.</p>
+      <p>Voltsure works with BM2, BM6, BM7, BM200 and BM300 Pro Bluetooth battery monitors, as many as you have, lithium batteries with a Bluetooth BMS (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries), Victron Smart devices and Renogy solar controllers. iPhone or iPad with iOS 18.5 or later, or a Mac with Apple silicon.</p>
       <div class="actions">
         <a class="store-badge" href="https://apps.apple.com/app/id6823759055"><img src="../assets/img/apps/app-store-badge.svg" alt="Download Voltsure on the App Store" height="54"></a>
         <a class="btn btn-secondary" href="devices.html">Check your monitor</a>

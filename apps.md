@@ -44,7 +44,7 @@ title: Apps
       <a href="voltsure/"><img class="app-icon" src="voltsure/assets/icon.svg" alt="Voltsure app icon"></a>
       <h3>Voltsure</h3>
       <div class="app-tagline">Private battery monitor for vans, motorhomes, caravans and boats</div>
-      <p>Brings any number of BM2, BM6 and BM7 Bluetooth battery monitors, in any mix, lithium batteries with Bluetooth (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries) and Victron Smart devices into one clear view of your leisure and starter batteries, with low-voltage alerts, history that catches up and Home Assistant. No account, no tracking, and your readings stay on your device unless you send them to your own Home Assistant.</p>
+      <p>Brings any number of BM2, BM6 and BM7 Bluetooth battery monitors, in any mix, lithium batteries with Bluetooth (Fogstar, Renogy, LiTime, ECO-WORTHY and other JBD-based batteries), Victron Smart devices and Renogy solar controllers into one clear view of your leisure and starter batteries, with low-voltage alerts, history that catches up and Home Assistant. No account, no tracking, and your readings stay on your device unless you send them to your own Home Assistant.</p>
       <div class="app-platforms">iPhone · iPad · Mac · CarPlay</div>
       <div class="app-links">
         <a href="https://apps.apple.com/app/id6823759055"><img src="assets/img/apps/app-store-badge.svg" alt="Download Voltsure on the App Store"></a>
