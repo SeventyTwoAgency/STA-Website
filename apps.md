@@ -53,4 +53,15 @@ title: Apps
       <a class="app-more" href="voltsure/">Find out more &rarr;</a>
     </div>
   </div>
+
+  <div class="col-lg-6 mb-4">
+    <div class="app-card">
+      <a href="coppertv/"><img class="app-icon" src="coppertv/assets/icon.svg" alt="CopperTV app icon"></a>
+      <h3>CopperTV</h3>
+      <div class="app-tagline">Live TV, movies and series from your own providers</div>
+      <p>A fast player with a proper programme guide and automatic stream failover, for the IPTV providers you already have. Add Xtream Codes, M3U or Dispatcharr sources, build your own lineup, and keep watching when a stream drops. CopperTV supplies no channels or subscriptions. No account, no analytics, no tracking.</p>
+      <div class="app-platforms">iPhone · iPad · Mac · Vision Pro · Android TV</div>
+      <a class="app-more" href="coppertv/">Find out more &rarr;</a>
+    </div>
+  </div>
 </div>
