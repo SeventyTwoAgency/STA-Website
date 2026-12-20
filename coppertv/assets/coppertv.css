@@ -243,3 +243,7 @@ img, svg { max-width: 100%; }
 .tiles figcaption { text-align:center; color:var(--muted); font-size:15px; margin-top:14px; }
 .tiles .art { max-width:300px; }
 @media (max-width: 860px) { .tiles { grid-template-columns: 1fr; } }
+
+/* Light mode: the gradient headline needs darker copper to stay readable on cream */
+@media (prefers-color-scheme: light) { .grad-text { background-image: linear-gradient(135deg, #b0602f, #8a431f); } }
+.card .icon-badge { color: #2a1a12; }
