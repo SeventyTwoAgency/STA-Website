@@ -9,7 +9,7 @@ pack's address and a country code (CopperTV's spec/setup-code.md §6), so a chan
 coppertv/lineup-codes.html has a code for every country with its channel list inside (§1, coppertv_lineups.py). These don't
 change after they are scanned: run this again for newer lists.
 Run this again too when a country is added or removed, or when what a country has changes.
-Nothing else links to the pages, and they ask search engines to leave them out.
+Only the unlisted coppertv/get.html links to these pages, and they link back. All three ask search engines to leave them out.
 """
 import base64
 import datetime
@@ -143,7 +143,7 @@ SETUP_PAGE = {
     "TITLE": "CopperTV setup codes",
     "HEADING": "Set up your country",
     "INTRO": "Scan a code to add a country's channel list, logos and guide to CopperTV. You see what it adds, and can change it, before anything is added.",
-    "ABOUT": "Setups are part of CopperTV Pro. If CopperTV asks you to update, your version is too old for these codes.",
+    "ABOUT": """Don't have CopperTV yet? <a href="get.html">Get CopperTV</a> first. Setups are part of CopperTV Pro. If CopperTV asks you to update, your version is too old for these codes.""",
     "OTHER": """Want the channel list inside the code itself? Use the <a href="lineup-codes.html">codes with the channel list inside</a>.""",
     "ENDING": """    <div class="callout all" id="everything">
       <h2>All countries in one code</h2>
@@ -159,7 +159,7 @@ LINEUP_PAGE = {
     "TITLE": "CopperTV channel list codes",
     "HEADING": "Channel lists inside a code",
     "INTRO": "Each code holds a country's whole channel list, so nothing has to be downloaded to read it. You see the list before anything is added.",
-    "ABOUT": "Setups are part of CopperTV Pro. These codes have a lot in them: scan from a computer or tablet screen, hold your phone steady and let the code fill the picture.",
+    "ABOUT": """Don't have CopperTV yet? <a href="get.html">Get CopperTV</a> first. Setups are part of CopperTV Pro. These codes have a lot in them: scan from a computer or tablet screen, hold your phone steady and let the code fill the picture.""",
     "OTHER": """A list doesn't change after you scan it. For lists that can update, use the <a href="setup-codes.html">setup codes</a>.""",
     "ENDING": """    <p class="muted">Lists made on {{DATE}}. These codes hold channel names, not streams, logins or subscriptions. Logos and guides are still downloaded from other people's websites, and you can turn them off before adding a list. Seventy Two Agency doesn't promise that the lists are complete.</p>
     <p class="muted">Lists named after a TV service come from <a href="https://github.com/PiratesIRC/Dispatcharr-Lineuparr-Plugin">Lineuparr</a>, copyright © 2026 Pirates IRC, used under the <a href="https://github.com/PiratesIRC/Dispatcharr-Lineuparr-Plugin/blob/main/LICENSE">MIT licence</a>, without their adult and radio groups. The others are made from the public domain <a href="https://github.com/iptv-org/database">iptv-org database</a>.</p>""",
