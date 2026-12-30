@@ -9,7 +9,7 @@ pack's address and a country code (CopperTV's spec/setup-code.md §6), so a chan
 coppertv/lineup-codes.html has a code for every country with its channel list inside (§1, coppertv_lineups.py). These don't
 change after they are scanned: run this again for newer lists.
 Run this again too when a country is added or removed, or when what a country has changes.
-Nothing else links to the pages, and they ask search engines to leave them out.
+Only the unlisted coppertv/get.html links to the setup codes (and they link back). All of them ask search engines to leave them out.
 """
 import base64
 import datetime
@@ -143,7 +143,7 @@ SETUP_PAGE = {
     "TITLE": "CopperTV setup codes",
     "HEADING": "Set up your country",
     "INTRO": "Scan a code to add a country's channel list, logos and guide to CopperTV. You see what it adds, and can change it, before anything is added.",
-    "ABOUT": "Setups are part of CopperTV Pro. If CopperTV asks you to update, your version is too old for these codes.",
+    "ABOUT": """Don't have CopperTV yet? <a href="get.html">Get CopperTV</a> first. Setups are part of CopperTV Pro. If CopperTV asks you to update, your version is too old for these codes.""",
     "OTHER": """Want the channel list inside the code itself? Use the <a href="lineup-codes.html">codes with the channel list inside</a>.""",
     "ENDING": """    <div class="callout all" id="everything">
       <h2>All countries in one code</h2>
